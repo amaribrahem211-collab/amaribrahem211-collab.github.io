@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The personal website of Ammar Ibrahim. Explore his interests in technology, digital creativity, and content creation.">
+  <meta name="author" content="Ammar Ibrahim">
+  <meta name="robots" content="index, follow">
+  <title>Ammar Ibrahim | Personal Website</title>
+  <style>
+    :root { color-scheme: dark; --gold:#d6b56d; --muted:#b9b5ad; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:Arial,Helvetica,sans-serif; background:#090909; color:#f7f4ee; }
+    header { padding:24px 8%; display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid #29251c; }
+    .brand { letter-spacing:3px; font-weight:700; color:var(--gold); }
+    nav a { color:#ddd; text-decoration:none; margin-left:22px; font-size:14px; }
+    nav a:hover { color:var(--gold); }
+    main { max-width:1100px; margin:auto; padding:72px 7% 50px; }
+    .hero { display:grid; grid-template-columns:1.05fr .95fr; gap:55px; align-items:center; }
+    .eyebrow { color:var(--gold); letter-spacing:4px; text-transform:uppercase; font-size:12px; }
+    h1 { font-size:clamp(42px,7vw,76px); line-height:1.02; margin:18px 0; letter-spacing:-2px; }
+    .intro { color:var(--muted); font-size:18px; line-height:1.8; max-width:540px; }
+    .photo-wrap { border:1px solid #7d6538; padding:10px; border-radius:18px; background:#15130f; }
+    .photo-wrap img { display:block; width:100%; aspect-ratio:4/5; object-fit:cover; object-position:center 25%; border-radius:11px; }
+    section { margin-top:95px; padding-top:25px; border-top:1px solid #302a20; }
+    h2 { color:var(--gold); letter-spacing:2px; font-size:17px; text-transform:uppercase; }
+    section p { color:var(--muted); line-height:1.9; max-width:760px; }
+    footer { padding:28px 8%; text-align:center; color:#8d887e; border-top:1px solid #29251c; font-size:13px; }
+    @media(max-width:720px) { header { padding:20px 6%; } nav a { margin-left:12px; font-size:12px; } main { padding-top:45px; } .hero { grid-template-columns:1fr; gap:32px; } .photo-wrap { max-width:430px; } section { margin-top:65px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">AMMAR IBRAHIM</div>
+    <nav><a href="#about">About</a><a href="#interests">Interests</a></nav>
+  </header>
+  <main>
+    <div class="hero">
+      <div>
+        <div class="eyebrow">Personal Website</div>
+        <h1>AMMAR<br>IBRAHIM</h1>
+        <p class="intro">Welcome to my personal website. I’m interested in technology, digital creativity, and content creation. This is a space to introduce myself and share the things I enjoy learning and creating.</p>
+      </div>
+      <div class="photo-wrap"><img src="profile.jpg" alt="Portrait of Ammar Ibrahim"></div>
+    </div>
+    <section id="about">
+      <h2>About Me</h2>
+      <p>My name is Ammar Ibrahim. I enjoy exploring new ideas, learning about technology, and expressing creativity through digital projects and content.</p>
+    </section>
+    <section id="interests">
+      <h2>Interests</h2>
+      <p>Technology · Digital Creativity · Design · Content Creation</p>
+    </section>
+  </main>
+  <footer>© 2026 Ammar Ibrahim. Personal website.</footer>
+</body>
+</html>
